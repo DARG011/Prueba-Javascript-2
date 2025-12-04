@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+section{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.titulo{
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.caja{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    height: 100%;
+    width: 100%;
+    border: 5px solid black
+}
+
+.convertidor{
+    display:flex;
+    gap: 1em;
+}
+
+.resultado{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem 0;
+}
